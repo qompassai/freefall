@@ -1,0 +1,9 @@
+[package]
+name = "freefall-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Framework-free core for gated screen actuation: line command grammar, four-mode actuation ladder, a pure per-command gate, a change-gated frame differ, and six-clock run telemetry. No dependencies, no OS calls."
+
+[lints]
+workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "freefall-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI surface for freefall-core: parse, decide, run, say, diff, replay. The only crate in the workspace that depends on clap."
+
+[dependencies]
+freefall-core = { path = "../freefall-core" }
+clap = { version = "=4.6.10", features = ["derive"] }
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "freefall"
+path = "src/main.rs"
